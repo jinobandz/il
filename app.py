@@ -4918,4 +4918,4 @@ async def restore_error(ctx, error):
 
 
 if __name__ == "__main__":
-    bot.run('MTQ4NTkwMDMxNjk0Mjc5ODg0OA.GTDHZm.x8uRvvay4ixNSya8H2OQMVw6yfoXwAcfW9Ch84')
+    bot.run('MTQ4NjcxMjkwNzI5NDE3OTMyOA.GW9o4q.3TcooNXcOXoc6HcL1qzMP3QbQLSni0tN4bdijc')
